@@ -1,0 +1,25 @@
+# Ignore centralized binaries
+/bin/
+
+# Build outputs and test artifacts
+*.exe
+*.test
+*.out
+coverage.out
+
+# Go vendor
+/vendor/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Logs
+*.log
